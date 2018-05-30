@@ -21,6 +21,6 @@ The tools and services used here include:
 * AWS Sagemaker, which ran Tensorflow in the cloud. It would be possible to use an EC2 instance but Sagemaker is a convenient and managed service that simplifies the process.
 * Github, acting as the central code repository.
 
-The following diagrams shows Sagemaker running the code from the Github repo and orchestrating all the steps of the pipeline, from ingestion to prediction:
+The following diagrams illustrates the interactions between Sagemaker and other components while the steps of the pipeline are orchestrated, from ingestion to prediction:
 
 ![Tooling](https://github.com/Originate/dbg-pds-tensorflow-demo/blob/master/diagrams/tools-diagram.png?raw=true)
