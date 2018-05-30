@@ -1,6 +1,6 @@
 # Data Ingestion And Processing
 
-The following diagram shows the pipeline that ingests and processes the data. Everything is orchestrated via Python operating in the 3 main Jupyter notebooks in this repo. 
+The following diagram shows the pipeline that ingests and processes the data. Everything is orchestrated via Python operating in the Jupyter notebooks in this repo. 
 
 ![Processes](https://github.com/Originate/dbg-pds-tensorflow-demo/blob/master/diagrams/architecture.png?raw=true)
 
